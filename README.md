@@ -20,7 +20,7 @@ Each stock record contains: `code`, `name`, `price`, `buy_price`,
 ## Run the web app
 
 ```bash
-cd /media/viva/agent/dsh/deepro/watchlist
+cd /home/username/watchlist
 yf_env/bin/python app.py
 # then open http://127.0.0.1:5000
 ```
