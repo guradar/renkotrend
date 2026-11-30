@@ -62,7 +62,7 @@ use `--force` to override.
 Run it manually:
 
 ```bash
-cd /media/viva/agent/dsh/deepro/watchlist
+cd /home/username/watchlist
 yf_env/bin/python update_prices.py            # normal run
 yf_env/bin/python update_prices.py --force    # ignore market-hours check
 ```
@@ -70,7 +70,7 @@ yf_env/bin/python update_prices.py --force    # ignore market-hours check
 Install in crontab (Mon–Fri 16:30 US/Eastern, i.e. after the close):
 
 ```cron
-30 16 * * 1-5 cd /media/viva/agent/dsh/deepro/watchlist && /media/viva/agent/dsh/deepro/watchlist/yf_env/bin/python /media/viva/agent/dsh/deepro/watchlist/update_prices.py >> /media/viva/agent/dsh/deepro/watchlist/update_prices.log 2>&1
+30 16 * * 1-5 cd /home/username/watchlist && /home/username/watchlist/yf_env/bin/python /home/username/watchlist/update_prices.py >> /home/username/watchlist/update_prices.log 2>&1
 ```
 
 (If the server's timezone is not US/Eastern, set `CRON_TZ=America/New_York`
