@@ -1,0 +1,41 @@
+[
+  {
+    "code": "512880.SS",
+    "name": "证券ETF",
+    "price": 0.954,
+    "buy_price": 1.08,
+    "position": 20000.0,
+    "ma5": 0.975,
+    "ma20": 0.991,
+    "renko": "4D2U3D",
+    "trend": "Down",
+    "signal": "Sell",
+    "notes": "网格交易策略运行中"
+  },
+  {
+    "code": "588000.SS",
+    "name": "科创50ETF",
+    "price": 1.258,
+    "buy_price": 1.388,
+    "position": 10000.0,
+    "ma5": 1.304,
+    "ma20": 1.311,
+    "renko": "3D1U7D",
+    "trend": "Down",
+    "signal": "Sell",
+    "notes": "强势反弹"
+  },
+  {
+    "code": "600941.SS",
+    "name": "中国移动",
+    "price": 109.24,
+    "buy_price": 98.0,
+    "position": 1000.0,
+    "ma5": 108.2,
+    "ma20": 104.21,
+    "renko": "1U3D9U",
+    "trend": "Up",
+    "signal": "Buy",
+    "notes": "突破新高，振荡"
+  }
+]
